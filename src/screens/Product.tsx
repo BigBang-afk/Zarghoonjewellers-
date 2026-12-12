@@ -91,7 +91,7 @@ export default function Product({ id, card }: { id: number; card?: Card }) {
       {c && (
         <div className="cta-bar">
           {available && <button className="btn ghost" onClick={() => setSheet('reserve')}>{t('Reserve')}</button>}
-          <button className="btn wa" onClick={enquire}><Icon name="wa" size={20} /> {t('Enquire on WhatsApp')}</button>
+          <button className="btn wa" onClick={enquire}><Icon name="wa" size={20} /> {t('WhatsApp')}</button>
         </div>
       )}
 

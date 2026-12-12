@@ -41,7 +41,7 @@ export default function Rates() {
           <div className="rate-sub">
             <div><small>{t('per gram')}</small><b>{fmt(cur.gram)}</b></div>
             <div><small>{t('per 10 g')}</small><b>{fmt(cur.ten_gram)}</b></div>
-            {cur.buy_gram ? <div><small>{t('Buying rate (old gold)')}</small><b>{fmt(cur.buy_gram * tola)}</b></div> : null}
+            {cur.buy_gram && cur.buy_gram < cur.gram ? <div><small>{t('Buying rate (old gold)')}</small><b>{fmt(cur.buy_gram * tola)}</b></div> : null}
           </div>
           <div className="muted small">{t('Updated')}: {rates?.updated_at}</div>
         </div>

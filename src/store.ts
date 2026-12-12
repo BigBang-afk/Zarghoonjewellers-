@@ -60,7 +60,7 @@ const UR: Record<string, string> = {
   'Apply': 'لاگو کریں', 'Clear': 'صاف کریں', 'Newest': 'نئے پہلے', 'Price: low to high': 'قیمت: کم سے زیادہ', 'Price: high to low': 'قیمت: زیادہ سے کم',
   'Weight: light to heavy': 'وزن: ہلکے سے بھاری', 'Weight: heavy to light': 'وزن: بھاری سے ہلکے', 'pieces': 'زیورات',
   'No pieces found': 'کوئی زیور نہیں ملا', 'Try another search or clear the filters.': 'کوئی اور تلاش کریں یا فلٹر صاف کریں۔',
-  'Enquire on WhatsApp': 'واٹس ایپ پر پوچھیں', 'Reserve': 'محفوظ کریں', 'Share': 'شیئر', 'Call': 'کال',
+  'Enquire on WhatsApp': 'واٹس ایپ پر پوچھیں', 'WhatsApp': 'واٹس ایپ پر پوچھیں', 'Reserve': 'محفوظ کریں', 'Share': 'شیئر', 'Call': 'کال',
   'Price breakdown': 'قیمت کی تفصیل', 'Gold value': 'سونے کی قیمت', 'Making': 'بنوائی', 'Stones': 'نگینے', 'Other': 'دیگر', 'Discount': 'رعایت', 'Total': 'کل',
   'Gross weight': 'کل وزن', 'Net gold': 'خالص سونا', 'Stone weight': 'نگینوں کا وزن', 'Hallmark': 'ہال مارک', 'Purity': 'خالص پن',
   'Live price at today\'s rate': 'آج کے ریٹ پر قیمت', 'Fixed price': 'مقررہ قیمت', 'You may also like': 'یہ بھی دیکھیں',

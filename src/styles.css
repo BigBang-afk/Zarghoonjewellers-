@@ -230,3 +230,8 @@ html[dir='rtl'] .rate-sub b, html[dir='rtl'] .calc-out b, html[dir='rtl'] .bd-li
 html[dir='rtl'] .rate-big-num { font-family: var(--serif); }
 html[dir='rtl'] .pcard-name, html[dir='rtl'] .announce span, html[dir='rtl'] .advice { unicode-bidi: plaintext; }
 html[dir='rtl'] .pcard-name { font-family: var(--sans); line-height: 1.3; }
+/* small phones (360px) */
+.rate-cell { padding: 10px 4px; min-width: 0; }
+.rate-cell b { font-size: clamp(13px, 3.9vw, 16px); letter-spacing: -.3px; }
+.rate-sub b { white-space: nowrap; font-size: clamp(12.5px, 3.6vw, 14.5px); }
+.cta-bar .btn { white-space: nowrap; font-size: 14.5px; padding: 0 14px; }
