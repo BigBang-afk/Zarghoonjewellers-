@@ -1,0 +1,40 @@
+ZARGHOON JEWELLERS - GOOGLE PLAY LISTING (copy and paste)
+
+App name (30):          Zarghoon Jewellers
+Short description (80): Live gold rate, today's jewellery prices and direct WhatsApp with the shop.
+Category:               Shopping
+Contact email:          [fill: shop email]
+Website:                https://zarghoonjewellers.com
+Privacy policy URL:     https://zarghoonjewellers.com/privacy-policy.php
+
+Full description:
+Zarghoon Jewellers, Liaquat Bazar, Quetta - now in your pocket.
+
+- Today's gold rate for 24K, 22K, 21K and 18K, per tola, per gram and per 10 grams, with a 30-day chart
+- See the full collection with live prices at today's rate and a clear price breakdown (gold, making, stones)
+- Search and filter by karat, category, budget and weight
+- Reserve a piece for 48 hours, or ask about it on WhatsApp with one tap
+- Gold calculator and rate alerts: we tell you when the rate drops to your price
+- Verify the hallmark of your Zarghoon piece
+- Book an appointment, bridal set builder, custom orders, name pendants, gift cards and gifts from abroad
+- Save your favourite pieces and send the list to the shop
+- English and Urdu
+
+Trust - Purity - Timeless Beauty.
+
+DATA SAFETY FORM (answers):
+- Does the app collect or share user data? Yes, collects. Not shared with third parties.
+- Data collected: Name and Phone number - only when the customer sends an enquiry, reservation or rate alert.
+  Purpose: App functionality / Customer support. Not optional for those forms. Encrypted in transit: Yes (HTTPS).
+- Users can request deletion: Yes (by WhatsApp to the shop).
+- No location, no contacts, no photos, no ads, no analytics.
+
+CONTENT RATING: answer "No" to violence, sexuality, gambling etc. -> Everyone.
+TARGET AUDIENCE: 18 and over.  ADS: No ads.
+APP ACCESS: All functions available without a login.
+
+FILES:
+- App bundle to upload:  Zarghoon_Jewellers_1.0.6.aab   (Production or Internal testing > Create new release)
+- App icon 512 x 512:    play-icon-512.png
+- Feature graphic:       feature-graphic-1024x500.png
+- Phone screenshots:     screenshots folder (8 phone screenshots, 1080 x 1920, real shop data)

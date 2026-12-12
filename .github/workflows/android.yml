@@ -69,6 +69,7 @@ jobs:
       - name: Collect files
         run: |
           mkdir -p out
+          (cd dist && zip -qr ../out/zarghoon-web-app.zip .)
           cp android/app/build/outputs/bundle/release/app-release.aab out/zarghoon-unsigned.aab
           cp android/app/build/outputs/apk/debug/app-debug.apk out/zarghoon-test-debug.apk
           ls -la out
