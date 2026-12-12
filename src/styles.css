@@ -177,6 +177,7 @@ html[dir='rtl'] .pd-name { font: 600 20px/1.9 var(--urdu); }
 .bd-line { display: flex; justify-content: space-between; gap: 10px; font-size: 13.5px; padding: 5px 0; color: #d8d2c6; }
 .bd-total { display: flex; justify-content: space-between; border-top: 1px dashed var(--line); margin-top: 6px; padding-top: 10px; font-size: 15px; } .bd-total b { color: var(--gold2); }
 .pd-desc { color: #d8d2c6; font-size: 14px; margin: 16px 0 0; white-space: pre-line; }
+.row-txt small { white-space: pre-line; }
 .trust { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding: 12px 14px; border-radius: 14px; background: rgba(216,180,106,.08); border: 1px solid rgba(216,180,106,.25); font-size: 13px; }
 .trust span { display: flex; align-items: center; gap: 6px; color: var(--gold2); }
 .cta-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; gap: 10px; padding: 12px 16px calc(12px + var(--safe-b)); background: rgba(11,11,12,.94); backdrop-filter: blur(14px); border-top: 1px solid var(--line); }

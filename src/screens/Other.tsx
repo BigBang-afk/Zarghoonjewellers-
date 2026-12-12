@@ -77,7 +77,7 @@ export function More() {
       <div className="rows">
         <Row icon="pin" title={shop?.name ?? 'Zarghoon Jewellers'} sub={shop?.address || 'Liaquat Bazar, Quetta'} onClick={() => nav.push({ name: 'store' })} />
         {shop?.phone && <Row icon="phone" title={t('Call')} sub={shop.phone} onClick={() => call(shop.phone)} />}
-        {shop?.whatsapp && <Row icon="wa" title="WhatsApp" sub={'+' + shop.whatsapp} onClick={() => whatsapp(shop.whatsapp, 'Assalam o Alaikum')} />}
+        {shop?.whatsapp && <Row icon="wa" title="WhatsApp" sub={shop.whatsapp} onClick={() => whatsapp(shop.whatsapp, 'Assalam o Alaikum')} />}
       </div>
 
       {(shop?.instagram || shop?.facebook || shop?.tiktok) && <>
@@ -160,7 +160,7 @@ export function Store() {
         <Row icon="pin" title={t('Directions')} sub={s?.address || 'Liaquat Bazar, Quetta'} onClick={() => s?.map && openExternal(s.map)} />
         {s?.hours && <Row icon="clock" title={t('Opening hours')} sub={s.hours} onClick={() => undefined} />}
         {s?.phone && <Row icon="phone" title={t('Call')} sub={s.phone} onClick={() => call(s.phone)} />}
-        {s?.whatsapp && <Row icon="wa" title="WhatsApp" sub={'+' + s.whatsapp} onClick={() => whatsapp(s.whatsapp, 'Assalam o Alaikum')} />}
+        {s?.whatsapp && <Row icon="wa" title="WhatsApp" sub={s.whatsapp} onClick={() => whatsapp(s.whatsapp, 'Assalam o Alaikum')} />}
         <Row icon="calendar" title={t('Book an appointment')} onClick={() => openSite('/appointment.php')} />
       </div>
     </div>
