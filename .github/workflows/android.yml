@@ -24,6 +24,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+          cache: gradle
 
       - name: Android SDK (already on the runner)
         run: |
@@ -48,8 +49,14 @@ jobs:
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon bundleRelease assembleDebug 2>&1 | tee ../build-log.txt
-          test ${PIPESTATUS[0]} -eq 0
+          # Maven Central sometimes answers "429 Too Many Requests": wait and try again.
+          for i in 1 2 3 4; do
+            ./gradlew --no-daemon -Dorg.gradle.internal.http.connectionTimeout=60000 -Dorg.gradle.internal.repository.max.retries=6 \
+              -Dorg.gradle.internal.repository.initial.backoff=2000 bundleRelease assembleDebug 2>&1 | tee ../build-log.txt
+            [ ${PIPESTATUS[0]} -eq 0 ] && exit 0
+            sleep $((i * 60))
+          done
+          exit 1
 
       - name: Share the error log if the build failed
         if: failure()
