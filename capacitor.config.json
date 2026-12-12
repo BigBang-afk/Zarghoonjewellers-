@@ -1,0 +1,10 @@
+{
+  "appId": "com.zarghoonjewellers.app",
+  "appName": "Zarghoon Jewellers",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#0b0b0c", "allowMixedContent": false },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 1200, "launchAutoHide": true, "backgroundColor": "#0b0b0c", "showSpinner": false, "androidScaleType": "CENTER_INSIDE" },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#0b0b0c", "overlaysWebView": false }
+  }
+}
