@@ -24,7 +24,6 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-          cache: gradle
 
       - name: Android SDK (already on the runner)
         run: |
